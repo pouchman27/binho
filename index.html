@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Binho | Nate vs Rex</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>⚽</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14251b;--cream:#fbf5e6;--turf:#1f6b43;--turf2:#1b5e3b;--wood:#c98d4b;--wood2:#8a5a2b;--nate:#2f6fd6;--rex:#e2552f;--gold:#f4c752}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:'Libre Franklin',system-ui,sans-serif;line-height:1.45}
+h1,h2,.num{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.02em}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(135deg,var(--wood),var(--wood2));padding:16px 12px 20px}
+.pitch{max-width:860px;margin:0 auto;border-radius:18px;border:3px solid #ffffffcc;position:relative;overflow:hidden;color:#fff;text-align:center;padding:26px 14px 24px;
+ background:repeating-linear-gradient(90deg,var(--turf) 0 60px,var(--turf2) 60px 120px);box-shadow:0 8px 26px #0005,inset 0 0 40px #0004}
+.pitch:before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px solid #ffffff38}
+.pitch:after{content:"";position:absolute;left:50%;top:50%;width:190px;height:190px;margin:-95px;border:2px solid #ffffff38;border-radius:50%}
+.pitch>*{position:relative;z-index:1}
+.peg{position:absolute;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2b5,#b5763a 70%);box-shadow:2px 3px 3px #0006;z-index:1}
+h1{font-size:clamp(56px,14vw,104px);line-height:.95;text-shadow:0 3px 0 #0006}
+.tag{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.board{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:18px auto 14px;max-width:520px}
+.side{border-radius:14px;padding:10px 4px 6px;box-shadow:0 4px 0 #0004;border:2px solid #ffffffaa}
+.side.a{background:var(--nate)}.side.b{background:var(--rex)}
+.side b{display:block;font-size:15px;text-transform:uppercase;letter-spacing:.14em}
+.side .num{font-size:clamp(76px,22vw,128px);line-height:.95;display:block}
+.dash{font-family:'Bebas Neue',sans-serif;font-size:46px;opacity:.8}
+.status{display:inline-block;background:#0009;border-radius:99px;padding:6px 16px;font-weight:600;font-size:14px}
+h2{font-size:34px;margin:30px 0 10px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px #0001}
+th,td{padding:12px 8px;text-align:center;border-bottom:1px solid #eee3c8}
+thead th{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#fff}
+thead th:nth-child(1){background:var(--nate)}thead th:nth-child(2){background:var(--ink)}thead th:nth-child(3){background:var(--rex)}
+tbody th{font-size:13px;font-weight:600;color:#6a6350}
+tbody td{font-family:'Bebas Neue',sans-serif;font-size:28px;width:31%}
+tr:last-child>*{border-bottom:0}
+.fine{font-size:12.5px;color:#6a6350;margin-top:8px}
+.card{background:#fff;border-radius:14px;padding:14px 16px;margin-bottom:12px;border-left:8px solid var(--nate);box-shadow:0 2px 10px #0001}
+.card.b{border-left-color:var(--rex)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.top h3{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:26px;letter-spacing:.02em}
+.pill{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#fff;background:var(--nate);border-radius:99px;padding:4px 12px}
+.card.b .pill{background:var(--rex)}
+.meta{font-size:13px;color:#6a6350;margin-top:2px}
+.lore{margin-top:10px;background:var(--cream);border:1px dashed var(--wood);border-radius:10px;padding:10px 12px;font-size:15px}
+.lore small{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--wood2)}
+.lore.none{color:#8d866f;font-size:13px}
+.next{border:2px dashed #b9ae8e;border-radius:14px;text-align:center;padding:16px;margin-bottom:12px;color:#6a6350}
+.next strong{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:24px;display:block;color:var(--ink)}
+footer{font-size:12px;color:#8d866f;text-align:center;padding:22px 16px 30px}
+</style>
+</head>
+<body>
+<header>
+ <div class="pitch">
+  <i class="peg" style="left:5%;top:12%"></i><i class="peg" style="right:5%;top:12%"></i><i class="peg" style="left:11%;top:25%"></i><i class="peg" style="right:11%;top:25%"></i>
+  <div class="tag">The official series ledger</div>
+  <h1>BINHO</h1>
+  <div class="board">
+   <div class="side a"><b id="na">Nate</b><span class="num" id="wa">0</span></div>
+   <div class="dash">–</div>
+   <div class="side b"><b id="nb">Rex</b><span class="num" id="wb">0</span></div>
+  </div>
+  <div class="status" id="status">Series is waiting on kickoff</div>
+ </div>
+</header>
+<main class="wrap">
+ <h2>Head to head</h2>
+ <table><thead><tr><th>Nate</th><th></th><th>Rex</th></tr></thead><tbody id="stats"></tbody></table>
+ <p class="fine" id="goalnote"></p>
+ <h2>Game log</h2>
+ <div id="log"></div>
+</main>
+<footer id="foot"></footer>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const day=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+function render(data){
+ const P=data.players, G=data.games, $=id=>document.getElementById(id);
+ // score is [Nate goals, Rex goals] or null
+ G.forEach(g=>{if(!P.includes(g.winner))throw new Error('Game '+g.n+': unknown winner');
+   if(g.score){const i=P.indexOf(g.winner);if(!(g.score[i]>g.score[1-i]))throw new Error('Game '+g.n+': score does not match winner')}});
+ const wins=P.map(p=>G.filter(g=>g.winner===p).length);
+ const scored=G.filter(g=>g.score);
+ const goals=P.map((p,i)=>scored.reduce((t,g)=>t+g.score[i],0));
+ let run=0,last=null;const best=[0,0];
+ G.forEach(g=>{run=g.winner===last?run+1:1;last=g.winner;const i=P.indexOf(g.winner);best[i]=Math.max(best[i],run)});
+ $('wa').textContent=wins[0];$('wb').textContent=wins[1];
+ if(G.length){const d=wins[0]-wins[1];
+  $('status').textContent=(d?P[d>0?0:1]+' leads the series '+Math.max(...wins)+'–'+Math.min(...wins):'Series tied '+wins[0]+'–'+wins[1])+' · '+last+(run===1?' won the last one':' has won '+run+' straight');}
+ const pct=i=>G.length?Math.round(100*wins[i]/G.length)+'%':'–';
+ const rows=[['Wins',wins[0],wins[1]],['Win rate',pct(0),pct(1)],
+  ['Current streak',...P.map(p=>p===last?'W'+run:'–')],
+  ['Longest streak',...best.map(b=>b?'W'+b:'–')],
+  ['Goals',...goals.map(v=>scored.length?v:'–')],
+  ['Goals per game',...goals.map(v=>scored.length?(v/scored.length).toFixed(1):'–')]];
+ $('stats').innerHTML=rows.map(r=>'<tr><td>'+r[1]+'</td><th>'+r[0]+'</th><td>'+r[2]+'</td></tr>').join('');
+ $('goalnote').textContent=!scored.length?'No final scores recorded yet, so goal stats start with the next scored game.':
+  scored.length<G.length?'Goal stats cover the '+scored.length+' of '+G.length+' games with a recorded score.':'';
+ $('log').innerHTML='<div class="next"><strong>Game '+(G.length+1)+'</strong>Waiting on kickoff</div>'+[...G].reverse().map(g=>
+  '<article class="card'+(g.winner===P[1]?' b':'')+'"><div class="top"><h3>Game '+g.n+(g.score?' · '+P[0]+' '+g.score[0]+', '+P[1]+' '+g.score[1]:'')+'</h3><span class="pill">'+esc(g.winner)+' won</span></div>'+
+  '<div class="meta">'+(g.date?day(g.date):'Date not recorded')+(g.score?'':' · Score not recorded')+'</div>'+
+  (g.note?'<div class="lore"><small>From the lore book</small>'+esc(g.note)+'</div>':'<div class="lore none">No lore on file for this one.</div>')+'</article>').join('');
+ $('foot').textContent='Updated '+day(data.updated);
+}
+fetch('games.json',{cache:'no-store'}).then(r=>r.json()).then(render).catch(e=>{document.getElementById('status').textContent='Could not load the game log';console.error(e)});
+</script>
+</body>
+</html>
