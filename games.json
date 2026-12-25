@@ -2,8 +2,8 @@
   "players": ["Nate", "Rex"],
   "updated": "2026-12-25",
   "games": [
-    {"n": 1, "winner": "Nate", "date": null, "score": null, "note": ""},
-    {"n": 2, "winner": "Nate", "date": null, "score": null, "note": ""},
-    {"n": 3, "winner": "Rex", "date": null, "score": [5, 7], "note": "Rex won despite the fact that he had 3 pegs pulled out."}
+    {"n": 1, "winner": "Nate", "date":"2026-12-25", "score": null, "note": ""},
+    {"n": 2, "winner": "Nate", "date": "2026-12-25", "score": null, "note": ""},
+    {"n": 3, "winner": "Rex", "date": "2026-12-25", "score": [5, 7], "note": "Rex won despite the fact that he had 3 pegs pulled out."}
   ]
 }
