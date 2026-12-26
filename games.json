@@ -6,6 +6,7 @@
     {"n": 2, "winner": "Nate", "date": "2026-12-25", "score": [7, 4], "note": "Rex had an own goal and a yellow card; each had a red card."}
 , {"n": 3, "winner": "Nate", "date": "2026-12-25", "score": [7, 3], "note": "Nate had a red card; Rex own goaled again."}
   ,
-      {"n": 4, "winner": "Rex", "date": "2026-12-26", "score": [5, 7], "note": ""}
+      {"n": 4, "winner": "Rex", "date": "2026-12-26", "score": [5, 7], "note": ""},
+          {"n": 5, "winner": "Nate", "date": "2026-12-26", "score": [7, 1], "note": "Rex finished it with his own own goal."}
   ]
 }
