@@ -63,7 +63,17 @@
         2,
         7
       ],
-      "note": ""
+      "note": "Nate had a red card"
+    },
+    {
+      "n": 7,
+      "winner": "Nate",
+      "date": "2026-12-26",
+      "score": [
+        7,
+        3
+      ],
+      "note": "Rex got a red card"
     }
   ]
 }
